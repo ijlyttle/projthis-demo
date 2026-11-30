@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-11-29 08:08:01.745728 UTC
+2026-11-30 08:11:18.173161 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "z"
+    ## [1] "e"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,8 +43,17 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##   rank package count       from         to
-    ## 1   78     zoo 21709 2026-11-27 2026-11-27
+    ##    rank      package count       from         to
+    ## 1     4    lifecycle 47313 2026-11-28 2026-11-28
+    ## 2     6    RcppEigen 45498 2026-11-28 2026-11-28
+    ## 3     8         glue 45020 2026-11-28 2026-11-28
+    ## 4    13       tibble 40191 2026-11-28 2026-11-28
+    ## 5    16       scales 37852 2026-11-28 2026-11-28
+    ## 6    17 RcppParallel 36464 2026-11-28 2026-11-28
+    ## 7    20     jsonlite 35544 2026-11-28 2026-11-28
+    ## 8    23  StanHeaders 34008 2026-11-28 2026-11-28
+    ## 9    25       gtable 33113 2026-11-28 2026-11-28
+    ## 10   26     generics 33033 2026-11-28 2026-11-28
 
 ## Steps
 
