@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-01 08:12:46.905946 UTC
+2026-12-02 08:11:38.890336 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "e"
+    ## [1] "f"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,17 +43,16 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##    rank      package count       from         to
-    ## 1     5    lifecycle 44703 2026-11-29 2026-11-29
-    ## 2     7    RcppEigen 42503 2026-11-29 2026-11-29
-    ## 3     8         glue 41681 2026-11-29 2026-11-29
-    ## 4    11       tibble 40141 2026-11-29 2026-11-29
-    ## 5    15       scales 37219 2026-11-29 2026-11-29
-    ## 6    17 RcppParallel 35697 2026-11-29 2026-11-29
-    ## 7    22     jsonlite 32821 2026-11-29 2026-11-29
-    ## 8    23  StanHeaders 32436 2026-11-29 2026-11-29
-    ## 9    24       gtable 32328 2026-11-29 2026-11-29
-    ## 10   28       farver 30787 2026-11-29 2026-11-29
+    ##   rank     package count       from         to
+    ## 1    5   lifecycle 67482 2026-11-30 2026-11-30
+    ## 2   13          fs 55736 2026-11-30 2026-11-30
+    ## 3   18        xfun 49635 2026-11-30 2026-11-30
+    ## 4   25        utf8 44721 2026-11-30 2026-11-30
+    ## 5   26   pkgconfig 44719 2026-11-30 2026-11-30
+    ## 6   31      farver 43258 2026-11-30 2026-11-30
+    ## 7   50     fastmap 35464 2026-11-30 2026-11-30
+    ## 8   57 fontawesome 33388 2026-11-30 2026-11-30
+    ## 9   95 systemfonts 22621 2026-11-30 2026-11-30
 
 ## Steps
 
