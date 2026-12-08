@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-07 08:10:00.694549 UTC
+2026-12-08 08:09:49.545763 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "m"
+    ## [1] "w"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,17 +43,13 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##    rank     package count       from         to
-    ## 1    12    magrittr 36495 2026-12-05 2026-12-05
-    ## 2    23   rmarkdown 28505 2026-12-05 2026-12-05
-    ## 3    42        mime 22842 2026-12-05 2026-12-05
-    ## 4    47     fastmap 21142 2026-12-05 2026-12-05
-    ## 5    48   htmltools 21089 2026-12-05 2026-12-05
-    ## 6    50      cachem 21001 2026-12-05 2026-12-05
-    ## 7    55        yaml 19898 2026-12-05 2026-12-05
-    ## 8    56 fontawesome 19747 2026-12-05 2026-12-05
-    ## 9    64    numDeriv 18564 2026-12-05 2026-12-05
-    ## 10   70     memoise 17559 2026-12-05 2026-12-05
+    ##   rank      package count       from         to
+    ## 1   11        withr 37771 2026-12-06 2026-12-06
+    ## 2   25    rmarkdown 29716 2026-12-06 2026-12-06
+    ## 3   36 RColorBrewer 25707 2026-12-06 2026-12-06
+    ## 4   56  fontawesome 20909 2026-12-06 2026-12-06
+    ## 5   79  htmlwidgets 15654 2026-12-06 2026-12-06
+    ## 6   94        waldo 12960 2026-12-06 2026-12-06
 
 ## Steps
 
