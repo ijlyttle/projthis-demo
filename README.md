@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-16 08:10:18.231996 UTC
+2026-12-17 08:08:47.085563 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "p"
+    ## [1] "e"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,17 +43,17 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##    rank   package count       from         to
-    ## 1     2   ggplot2 64839 2026-12-14 2026-12-14
-    ## 2     7     dplyr 53564 2026-12-14 2026-12-14
-    ## 3     9      Rcpp 52997 2026-12-14 2026-12-14
-    ## 4    16     cpp11 45192 2026-12-14 2026-12-14
-    ## 5    20    pillar 42136 2026-12-14 2026-12-14
-    ## 6    22 RcppEigen 41303 2026-12-14 2026-12-14
-    ## 7    24     purrr 40279 2026-12-14 2026-12-14
-    ## 8    33 pkgconfig 36118 2026-12-14 2026-12-14
-    ## 9    41  processx 34103 2026-12-14 2026-12-14
-    ## 10   46   openssl 33234 2026-12-14 2026-12-14
+    ##    rank     package count       from         to
+    ## 1     5   lifecycle 57736 2026-12-15 2026-12-15
+    ## 2     8        glue 52562 2026-12-15 2026-12-15
+    ## 3    13    jsonlite 48139 2026-12-15 2026-12-15
+    ## 4    16      tibble 46402 2026-12-15 2026-12-15
+    ## 5    18   RcppEigen 45924 2026-12-15 2026-12-15
+    ## 6    19      scales 44375 2026-12-15 2026-12-15
+    ## 7    24      gtable 38762 2026-12-15 2026-12-15
+    ## 8    28    generics 37324 2026-12-15 2026-12-15
+    ## 9    29 viridisLite 37172 2026-12-15 2026-12-15
+    ## 10   30      farver 37023 2026-12-15 2026-12-15
 
 ## Steps
 
