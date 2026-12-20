@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-19 08:07:32.012059 UTC
+2026-12-20 08:07:53.694678 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "v"
+    ## [1] "u"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,14 +43,17 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##   rank     package count       from         to
-    ## 1    4       vctrs 60413 2026-12-17 2026-12-17
-    ## 2   31      farver 36595 2026-12-17 2026-12-17
-    ## 3   32 viridisLite 36368 2026-12-17 2026-12-17
-    ## 4   65    evaluate 27139 2026-12-17 2026-12-17
-    ## 5   74    numDeriv 24855 2026-12-17 2026-12-17
-    ## 6   84   tidyverse 21381 2026-12-17 2026-12-17
-    ## 7   99      httpuv 18471 2026-12-17 2026-12-17
+    ##    rank     package count       from         to
+    ## 1     4        xfun 56887 2026-12-18 2026-12-18
+    ## 2     8        glue 48153 2026-12-18 2026-12-18
+    ## 3    29       purrr 33468 2026-12-18 2026-12-18
+    ## 4    34        utf8 32082 2026-12-18 2026-12-18
+    ## 5    40        curl 29553 2026-12-18 2026-12-18
+    ## 6    65    evaluate 24676 2026-12-18 2026-12-18
+    ## 7    66 prettyunits 24507 2026-12-18 2026-12-18
+    ## 8    69   jquerylib 23709 2026-12-18 2026-12-18
+    ## 9    71    pkgbuild 23459 2026-12-18 2026-12-18
+    ## 10   76    numDeriv 21445 2026-12-18 2026-12-18
 
 ## Steps
 
