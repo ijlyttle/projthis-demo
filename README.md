@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-24 08:08:22.896938 UTC
+2026-12-25 08:08:08.77227 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "f"
+    ## [1] "y"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,17 +43,17 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##    rank     package  count       from         to
-    ## 1     1          fs 113953 2026-12-22 2026-12-22
-    ## 2     6   lifecycle  52681 2026-12-22 2026-12-22
-    ## 3    26      farver  34788 2026-12-22 2026-12-22
-    ## 4    31        utf8  33735 2026-12-22 2026-12-22
-    ## 5    32   pkgconfig  33692 2026-12-22 2026-12-22
-    ## 6    35        xfun  31956 2026-12-22 2026-12-22
-    ## 7    54     fastmap  27701 2026-12-22 2026-12-22
-    ## 8    62 fontawesome  26115 2026-12-22 2026-12-22
-    ## 9    89 systemfonts  18740 2026-12-22 2026-12-22
-    ## 10   91     diffobj  18568 2026-12-22 2026-12-22
+    ##    rank     package count       from         to
+    ## 1     5   lifecycle 45661 2026-12-23 2026-12-23
+    ## 2    14       dplyr 38027 2026-12-23 2026-12-23
+    ## 3    41      crayon 25865 2026-12-23 2026-12-23
+    ## 4    42       shiny 25767 2026-12-23 2026-12-23
+    ## 5    56       tidyr 24059 2026-12-23 2026-12-23
+    ## 6    57  tidyselect 24003 2026-12-23 2026-12-23
+    ## 7    62        yaml 21987 2026-12-23 2026-12-23
+    ## 8    64     tinytex 21879 2026-12-23 2026-12-23
+    ## 9    65 prettyunits 21802 2026-12-23 2026-12-23
+    ## 10   67   jquerylib 20745 2026-12-23 2026-12-23
 
 ## Steps
 
