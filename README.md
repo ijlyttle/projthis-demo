@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-25 08:08:08.77227 UTC
+2026-12-26 08:07:36.335705 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -35,7 +35,7 @@ letter <- sample(letters, 1)
 letter
 ```
 
-    ## [1] "y"
+    ## [1] "g"
 
 ``` r
 cran_top_downloads(when = "last-day", count = 100) %>%
@@ -43,17 +43,17 @@ cran_top_downloads(when = "last-day", count = 100) %>%
   head(10)
 ```
 
-    ##    rank     package count       from         to
-    ## 1     5   lifecycle 45661 2026-12-23 2026-12-23
-    ## 2    14       dplyr 38027 2026-12-23 2026-12-23
-    ## 3    41      crayon 25865 2026-12-23 2026-12-23
-    ## 4    42       shiny 25767 2026-12-23 2026-12-23
-    ## 5    56       tidyr 24059 2026-12-23 2026-12-23
-    ## 6    57  tidyselect 24003 2026-12-23 2026-12-23
-    ## 7    62        yaml 21987 2026-12-23 2026-12-23
-    ## 8    64     tinytex 21879 2026-12-23 2026-12-23
-    ## 9    65 prettyunits 21802 2026-12-23 2026-12-23
-    ## 10   67   jquerylib 20745 2026-12-23 2026-12-23
+    ##    rank   package count       from         to
+    ## 1     1     rlang 51097 2026-12-24 2026-12-24
+    ## 2     3   ggplot2 42852 2026-12-24 2026-12-24
+    ## 3     7 RcppEigen 41044 2026-12-24 2026-12-24
+    ## 4     8      glue 39794 2026-12-24 2026-12-24
+    ## 5    13  magrittr 36732 2026-12-24 2026-12-24
+    ## 6    27    gtable 28093 2026-12-24 2026-12-24
+    ## 7    31    digest 27016 2026-12-24 2026-12-24
+    ## 8    33  generics 26973 2026-12-24 2026-12-24
+    ## 9    38 pkgconfig 26221 2026-12-24 2026-12-24
+    ## 10   41  labeling 25407 2026-12-24 2026-12-24
 
 ## Steps
 
