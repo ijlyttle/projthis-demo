@@ -1,6 +1,6 @@
 projthis Demonstration
 ================
-2026-12-30 08:08:21.919811 UTC
+2026-12-31 08:08:04.219772 UTC
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -44,7 +44,7 @@ cran_top_downloads(when = "last-day", count = 100) %>%
 ```
 
     ##   rank package count       from         to
-    ## 1   99     zoo 15044 2026-12-28 2026-12-28
+    ## 1   98     zoo 14527 2026-12-29 2026-12-29
 
 ## Steps
 
